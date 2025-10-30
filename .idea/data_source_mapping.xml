@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/ef14a92f-4de1-4d96-921a-84ab7182c2f3/DDL.sql" value="ef14a92f-4de1-4d96-921a-84ab7182c2f3" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/ef14a92f-4de1-4d96-921a-84ab7182c2f3/DML.sql" value="ef14a92f-4de1-4d96-921a-84ab7182c2f3" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/ef14a92f-4de1-4d96-921a-84ab7182c2f3/DQL.sql" value="ef14a92f-4de1-4d96-921a-84ab7182c2f3" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/ef14a92f-4de1-4d96-921a-84ab7182c2f3/console.sql" value="ef14a92f-4de1-4d96-921a-84ab7182c2f3" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/ef14a92f-4de1-4d96-921a-84ab7182c2f3/maomao.sql" value="ef14a92f-4de1-4d96-921a-84ab7182c2f3" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/ef14a92f-4de1-4d96-921a-84ab7182c2f3/view.sql" value="ef14a92f-4de1-4d96-921a-84ab7182c2f3" />
+  </component>
+</project>
